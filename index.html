@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MindCheck – SDG 3 Well-Being</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #2A9D8F;
+      --secondary: #264653;
+      --background: #F7FAFA;
+      --card-bg: #FFFFFF;
+      --accent: #E9F1F1;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background: var(--background);
+      color: #333;
+      line-height: 1.7;
+    }
+
+    h1, h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--secondary);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 80px 24px;
+    }
+
+    /* HERO */
+    header {
+      background: linear-gradient(135deg, #2A9D8F, #3FB5A3);
+      color: white;
+      text-align: center;
+      padding: 100px 24px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 16px;
+      color: white;
+    }
+
+    header p {
+      font-size: 1.25rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .btn {
+      margin-top: 32px;
+      display: inline-block;
+      padding: 14px 36px;
+      background: white;
+      color: var(--primary);
+      font-weight: 700;
+      border-radius: 32px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    section {
+      margin-bottom: 90px;
+    }
+
+    .alt-bg {
+      background: var(--accent);
+      padding: 80px 24px;
+    }
+
+    /* CARDS */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.1rem;
+      color: var(--primary);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 0.9rem;
+      background: #eef7f6;
+      padding: 8px 14px;
+      border-radius: 20px;
+      color: var(--secondary);
+      font-weight: 600;
+    }
+
+    footer {
+      background: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Mental Health Matters</h1>
+  <p>A calm space to reflect, reset, and support your well-being</p>
+  <a href="#check" class="btn">Start Your Check-In</a>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2>Why Mental Well-Being Matters</h2>
+    <p>
+      Stress, burnout, and emotional fatigue affect many people, yet the signs are often ignored.
+      Mental well-being is not about perfection — it’s about awareness and small, consistent actions.
+    </p>
+  </section>
+
+</div>
+
+<div class="alt-bg" id="check">
+  <div class="container">
+    <h2>Quick Self-Check</h2>
+    <p>Answer honestly. This is for reflection only.</p>
+
+    <div class="card-grid">
+      <div class="card"><h3>🧠 Mental Energy</h3>Have you felt mentally exhausted recently?</div>
+      <div class="card"><h3>🔄 Switching Off</h3>Do you struggle to disconnect from stress or work?</div>
+      <div class="card"><h3>⚖️ Overload</h3>Have you felt overwhelmed more often than usual?</div>
+      <div class="card"><h3>😴 Rest</h3>Are you getting enough quality sleep?</div>
+      <div class="card"><h3>⏸️ Breaks</h3>Do you take intentional breaks during the day?</div>
+    </div>
+
+    <div class="badge">🔒 Private • Non-diagnostic • Awareness-only</div>
+  </div>
+</div>
+
+<div class="container">
+
+  <section>
+    <h2>Small Actions That Help</h2>
+
+    <div class="card-grid">
+      <div class="card"><h3>🧠 Mental Breaks</h3>Pause and breathe between tasks.</div>
+      <div class="card"><h3>😴 Rest & Sleep</h3>Protect your sleep schedule.</div>
+      <div class="card"><h3>🚶 Daily Movement</h3>Move your body every day.</div>
+      <div class="card"><h3>📵 Digital Balance</h3>Reduce screen overload.</div>
+      <div class="card"><h3>💬 Connection</h3>Talk to someone you trust.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>It’s Okay to Ask for Help</h2>
+    <p>
+      If emotional challenges begin to affect daily life, reaching out for trusted or professional
+      support is a strong and healthy decision.
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  <p><strong>Supporting SDG 3 – Good Health & Well-Being</strong></p>
+  <p>Built for the Virtual SDG Collab Lab</p>
+</footer>
+
+</body>
+</html>
