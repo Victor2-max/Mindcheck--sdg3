@@ -1,193 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>MindCheck – SDG 3 Well-Being</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <title>MindCheck — SDG 3 | Good Health & Well-Being</title>
+
+  <meta name="description" content="MindCheck is a simple digital well-being awareness page supporting SDG 3: Good Health and Well-Being.">
 
   <style>
-    :root {
-      --primary: #2A9D8F;
-      --secondary: #264653;
-      --background: #F7FAFA;
-      --card-bg: #FFFFFF;
-      --accent: #E9F1F1;
-    }
-
     body {
-      margin: 0;
-      font-family: 'Open Sans', sans-serif;
-      background: var(--background);
+      font-family: Arial, sans-serif;
+      background-color: #f4f7f6;
       color: #333;
-      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
     }
 
-    h1, h2 {
-      font-family: 'Montserrat', sans-serif;
-      color: var(--secondary);
-    }
-
-    .container {
-      max-width: 1000px;
-      margin: auto;
-      padding: 80px 24px;
-    }
-
-    /* HERO */
     header {
-      background: linear-gradient(135deg, #2A9D8F, #3FB5A3);
+      background: #2e7d32;
       color: white;
+      padding: 40px 20px;
       text-align: center;
-      padding: 100px 24px;
-    }
-
-    header h1 {
-      font-size: 3rem;
-      margin-bottom: 16px;
-      color: white;
-    }
-
-    header p {
-      font-size: 1.25rem;
-      max-width: 600px;
-      margin: auto;
-    }
-
-    .btn {
-      margin-top: 32px;
-      display: inline-block;
-      padding: 14px 36px;
-      background: white;
-      color: var(--primary);
-      font-weight: 700;
-      border-radius: 32px;
-      text-decoration: none;
-      transition: all 0.3s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
     }
 
     section {
-      margin-bottom: 90px;
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: auto;
     }
 
-    .alt-bg {
-      background: var(--accent);
-      padding: 80px 24px;
+    h2 {
+      color: #2e7d32;
     }
 
-    /* CARDS */
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 24px;
-      margin-top: 40px;
+    button {
+      background: #2e7d32;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
     }
 
-    .card {
-      background: var(--card-bg);
-      padding: 28px;
-      border-radius: 16px;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
-    }
-
-    .card h3 {
-      margin-top: 0;
-      font-size: 1.1rem;
-      color: var(--primary);
-    }
-
-    .badge {
-      display: inline-block;
-      margin-top: 16px;
-      font-size: 0.9rem;
-      background: #eef7f6;
-      padding: 8px 14px;
-      border-radius: 20px;
-      color: var(--secondary);
-      font-weight: 600;
+    button:hover {
+      background: #1b5e20;
     }
 
     footer {
-      background: var(--secondary);
-      color: white;
       text-align: center;
-      padding: 50px 20px;
-      font-size: 0.95rem;
+      padding: 20px;
+      background: #e0e0e0;
+      font-size: 14px;
     }
   </style>
 </head>
+
 <body>
 
 <header>
-  <h1>Your Mental Health Matters</h1>
-  <p>A calm space to reflect, reset, and support your well-being</p>
-  <a href="#check" class="btn">Start Your Check-In</a>
+  <h1>MindCheck</h1>
+  <p>Supporting SDG 3: Good Health & Well-Being</p>
 </header>
 
-<div class="container">
+<section>
+  <h2>Why Mental Well-Being Matters</h2>
+  <p>
+    Mental well-being is an essential part of overall health.
+    Many young people experience stress, anxiety, and emotional burnout,
+    yet awareness and early self-care are often overlooked.
+  </p>
+  <p>
+    MindCheck encourages reflection, balance, and simple healthy habits
+    to support mental well-being.
+  </p>
+</section>
 
-  <section>
-    <h2>Why Mental Well-Being Matters</h2>
-    <p>
-      Stress, burnout, and emotional fatigue affect many people, yet the signs are often ignored.
-      Mental well-being is not about perfection — it’s about awareness and small, consistent actions.
-    </p>
-  </section>
+<section>
+  <h2>Quick Self-Check</h2>
+  <p>
+    Take a moment to reflect on your current state:
+  </p>
+  <ul>
+    <li>Have you been feeling stressed or overwhelmed lately?</li>
+    <li>Are you getting enough rest and sleep?</li>
+    <li>Do you feel emotionally balanced most days?</li>
+  </ul>
 
-</div>
+  <button>Take a 60-Second Self-Check</button>
+  <p><em>Your well-being matters. Small steps make a big difference.</em></p>
+</section>
 
-<div class="alt-bg" id="check">
-  <div class="container">
-    <h2>Quick Self-Check</h2>
-    <p>Answer honestly. This is for reflection only.</p>
+<section>
+  <h2>What Your Self-Check Means</h2>
+  <p>
+    This self-check is designed to help you pause and reflect.
+    If you notice high stress, tiredness, or low motivation,
+    it may be a sign to rest, talk to someone you trust,
+    or adopt healthier daily habits.
+  </p>
+  <p>
+    <strong>Note:</strong> MindCheck does not diagnose medical conditions.
+    It is an awareness tool to support good mental well-being.
+  </p>
+</section>
 
-    <div class="card-grid">
-      <div class="card"><h3>🧠 Mental Energy</h3>Have you felt mentally exhausted recently?</div>
-      <div class="card"><h3>🔄 Switching Off</h3>Do you struggle to disconnect from stress or work?</div>
-      <div class="card"><h3>⚖️ Overload</h3>Have you felt overwhelmed more often than usual?</div>
-      <div class="card"><h3>😴 Rest</h3>Are you getting enough quality sleep?</div>
-      <div class="card"><h3>⏸️ Breaks</h3>Do you take intentional breaks during the day?</div>
-    </div>
+<section>
+  <h2>Healthy Actions You Can Take</h2>
 
-    <div class="badge">🔒 Private • Non-diagnostic • Awareness-only</div>
-  </div>
-</div>
+  <h3>🥗 Balanced Diet</h3>
+  <p>
+    Eating balanced meals helps improve energy, mood, and immunity.
+    Include fruits, vegetables, whole grains, and drink enough water daily.
+  </p>
 
-<div class="container">
+  <h3>😴 Rest & Sleep</h3>
+  <p>
+    Quality sleep helps the brain recover and manage stress.
+    Try to maintain regular sleep times and limit screen use before bed.
+  </p>
 
-  <section>
-    <h2>Small Actions That Help</h2>
+  <h3>🧘 Meditation & Calm Moments</h3>
+  <p>
+    Simple breathing exercises or quiet moments can reduce stress.
+    Even 5 minutes of calm breathing or silence can help reset the mind.
+  </p>
+</section>
 
-    <div class="card-grid">
-      <div class="card"><h3>🧠 Mental Breaks</h3>Pause and breathe between tasks.</div>
-      <div class="card"><h3>😴 Rest & Sleep</h3>Protect your sleep schedule.</div>
-      <div class="card"><h3>🚶 Daily Movement</h3>Move your body every day.</div>
-      <div class="card"><h3>📵 Digital Balance</h3>Reduce screen overload.</div>
-      <div class="card"><h3>💬 Connection</h3>Talk to someone you trust.</div>
-    </div>
-  </section>
-
-  <section>
-    <h2>It’s Okay to Ask for Help</h2>
-    <p>
-      If emotional challenges begin to affect daily life, reaching out for trusted or professional
-      support is a strong and healthy decision.
-    </p>
-  </section>
-
-</div>
+<section>
+  <h2>Our Goal</h2>
+  <p>
+    MindCheck supports SDG 3 by promoting awareness, reflection,
+    and simple habits that encourage good health and well-being
+    in everyday life.
+  </p>
+</section>
 
 <footer>
-  <p><strong>Supporting SDG 3 – Good Health & Well-Being</strong></p>
-  <p>Built for the Virtual SDG Collab Lab</p>
+  <p>MindCheck • SDG 3 Challenge • Digital Awareness Prototype</p>
 </footer>
 
 </body>
 </html>
+
+
+ 
+
+ 
+ 
+
